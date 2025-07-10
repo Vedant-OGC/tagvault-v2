@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "tagName": "Gaming Hub",
+    "tagImageUrl": "/api/placeholder/64/64",
+    "serverInvite": "discord.gg/gaminghub",
+    "serverId": "123456789012345678",
+    "memberCount": 15420,
+    "description": "The ultimate gaming community",
+    "submittedAt": "2024-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "tagName": "Music Lovers",
+    "tagImageUrl": "/api/placeholder/64/64",
+    "serverInvite": "discord.gg/musiclovers",
+    "serverId": "234567890123456789",
+    "memberCount": 8934,
+    "description": "Share and discover music together",
+    "submittedAt": "2024-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "tagName": "Art Studio",
+    "tagImageUrl": "/api/placeholder/64/64",
+    "serverInvite": "discord.gg/artstudio",
+    "serverId": "345678901234567890",
+    "memberCount": 5673,
+    "description": "Creative community for artists",
+    "submittedAt": "2024-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "tagName": "Tech Talk",
+    "tagImageUrl": "/api/placeholder/64/64",
+    "serverInvite": "discord.gg/techtalk",
+    "serverId": "456789012345678901",
+    "memberCount": 12890,
+    "description": "Discuss latest tech trends",
+    "submittedAt": "2024-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "tagName": "Book Club",
+    "tagImageUrl": "/api/placeholder/64/64",
+    "serverInvite": "discord.gg/bookclub",
+    "serverId": "567890123456789012",
+    "memberCount": 3421,
+    "description": "Read and discuss books together",
+    "submittedAt": "2024-01-11T00:00:00.000Z"
+  }
+]
