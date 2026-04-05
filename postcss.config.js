@@ -4,3 +4,5 @@ export default {
     autoprefixer: {},
   },
 }
+
+# Note: 2026-04-05 - maintenance update
